@@ -216,18 +216,9 @@ Technical Hub | June 2024 – July 2024
 
 ---
 
-## 📊 GitHub Analytics
+## 📈 Contribution Activity
 
-<div align="center">
-
-
-![GitHub Contributions](https://github-readme-stats.vercel.app/api?username=20255-CM-055&show_icons=true&theme=tokyonight)
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=20255-CM-055&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="70%" src="https://streak-stats.demolab.com?user=20255-CM-055&theme=tokyonight&hide_border=true" />
-
-</div>
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=20255-CM-055&theme=tokyo-night)
 
 ---
 
