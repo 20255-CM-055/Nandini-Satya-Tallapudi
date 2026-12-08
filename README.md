@@ -216,10 +216,6 @@ Technical Hub | June 2024 – July 2024
 
 ---
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=20255-CM-055&show_icons=true&theme=tokyonight)
-
 ---
 
 <div align="center">
