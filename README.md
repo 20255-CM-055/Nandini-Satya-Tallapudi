@@ -216,8 +216,6 @@ Technical Hub | June 2024 – July 2024
 
 ---
 
----
-
 <div align="center">
 
 ### 💬 Let's Connect and Build Something Amazing!
