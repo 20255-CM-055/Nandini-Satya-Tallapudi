@@ -220,7 +220,8 @@ Technical Hub | June 2024 – July 2024
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=20255-CM-055&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+![GitHub Contributions](https://github-readme-stats.vercel.app/api?username=20255-CM-055&show_icons=true&theme=tokyonight)
 
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=20255-CM-055&layout=compact&theme=tokyonight&hide_border=true" />
 
