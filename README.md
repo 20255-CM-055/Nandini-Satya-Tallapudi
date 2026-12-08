@@ -76,23 +76,111 @@
 
 ## 🚀 Featured Projects
 
-### 🤖 Multi-Agent AI Research Assistant
+### 🤖 1. Multi-Agent AI Research Assistant
 
-A multi-agent research assistant designed to plan research tasks, retrieve information, evaluate sources, and generate structured research reports.
+An AI-powered research assistant that uses multiple agents to plan research tasks, retrieve and evaluate web content, perform semantic search, and generate structured research reports.
 
-**Tech Stack:** Python · FastAPI · LangGraph · LangChain · ChromaDB · Groq · Tavily · SQLite
+**Tech Stack:** Python · FastAPI · LangGraph · LangChain · ChromaDB · SQLite · Tavily · Groq
 
-### 🧠 AI-Powered Mental Health Journal Analyzer
+🔗 [View Project](https://drive.google.com/file/d/15D-cFavPN_VMIzYnFwA-84vXLZYeNu_r/view?usp=sharing)
 
-An application that analyzes journal entries using NLP techniques and provides meaningful insights from written content.
+---
+
+### 🧠 2. AI-Powered Mental Health Journal Analyzer
+
+A cross-platform journaling application that analyzes journal entries using NLP to detect emotions and provide confidence-based insights.
 
 **Tech Stack:** React Native · Node.js · Express.js · FastAPI · MongoDB · NLP
 
-### 🎯 SkillQuest
+🔗 [View Project](https://bit.ly/49QFX0G)
 
-An interactive learning platform featuring courses, quizzes, AI-powered doubt resolution, and learning features.
+---
 
-**Tech Stack:** React Native · Google Gemini API
+### 🎯 3. SkillQuest
+
+A cross-platform mobile application for AI-driven mentorship and learning, featuring courses, quizzes, and AI-powered doubt resolution.
+
+**Tech Stack:** React Native · Node.js · Express.js · Google Gemini API
+
+🔗 [View Project](https://bit.ly/44gzYjd)
+
+---
+
+### 🍲 4. YumMate
+
+A mobile recipe suggestion application with an AI chatbot that recommends dishes based on available ingredients, provides cooking instructions, and lets users save their favorite recipes.
+
+**Tech Stack:** React Native · Node.js · Express.js · Google Gemini API
+
+🔗 [View Project](https://bit.ly/3XGgKjj)
+
+---
+
+### ✈️ 5. Travel Tale Website
+
+A tourism website focused on France that allows users to explore popular destinations, discover routes, and explore transportation and attraction booking options.
+
+**Tech Stack:** HTML5 · CSS3 · JavaScript
+
+🔗 [Live Demo](https://the-travel-tale.vercel.app/)
+
+---
+
+### 🎬 6. Netflix Clone
+
+A React-based Netflix UI clone featuring a hero section, navigation header, and organized movie and TV show thumbnails.
+
+**Tech Stack:** React.js · CSS · JavaScript
+
+🔗 [View Project](https://drive.google.com/file/d/1K19xlbG2R2ieydga8pc5Pd6KjBHxs-68/view?usp=sharing)
+
+---
+
+### 💡 7. AltLights Website
+
+Developed a responsive homepage with interactive features, dynamic galleries, hover effects, and a clean user interface.
+
+**Tech Stack:** HTML5 · CSS3 · JavaScript
+
+🔗 [Live Demo](https://altlights.vercel.app/)
+
+---
+
+### 🛍️ 8. Shop Ease
+
+A React-based shopping application where users can search for products, add items to their cart, and remove items as needed.
+
+**Tech Stack:** React.js · JavaScript
+
+🔗 [Live Demo](https://shop-ease-weld-eight.vercel.app/)
+
+---
+
+### 🌌 9. Celestial Navigator UI
+
+A visually engaging and interactive solar system interface designed using Figma.
+
+**Tech Stack:** Figma · UI/UX Design · Prototyping
+
+🔗 [View Design](https://www.figma.com/proto/a7mhJK9BiSInPrHvkq72ti/Untitled?node-id=1-21&starting-point-node-id=1%3A2)
+
+---
+
+### 🛒 10. Grabber – Grocery App UI
+
+Designed and prototyped a grocery shopping application UI in Figma, focusing on intuitive navigation and visually appealing interfaces.
+
+**Tech Stack:** Figma · UI/UX Design · Prototyping
+
+🔗 [View Design](https://drive.google.com/file/d/1LIMXS3fe21MTmWjWuoFhpFhG4YYfXboG/view?usp=sharing)
+
+---
+
+### 🧭 11. Navigator UI
+
+An interactive UI design project created using Figma.
+
+🔗 [View Design](https://bit.ly/45IIA37)
 
 ---
 
