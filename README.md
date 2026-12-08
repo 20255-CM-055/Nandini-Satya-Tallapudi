@@ -216,9 +216,9 @@ Technical Hub | June 2024 – July 2024
 
 ---
 
-## 📈 Contribution Activity
+## 📊 GitHub Statistics
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=20255-CM-055&theme=tokyo-night)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=20255-CM-055&show_icons=true&theme=tokyonight&hide_border=true)
 
 ---
 
