@@ -196,11 +196,11 @@ Technical Hub | June 2024 – July 2024
 
 ## 🏆 Achievements
 
-- 🥇 Secured 1st place in a JNTUK Web Designing Contest.
+- 🥇 Secured 1st place in a JNTUV Web Designing Contest.
 - ⭐ Earned 5-star ratings in Java and C++ on HackerRank.
-- 💡 Solved 200+ problems on LeetCode.
-- 💡 Solved 200+ problems on GeeksforGeeks.
-- 💡 Solved 250+ problems on CodeChef.
+- 💡 Solved 150+ problems on LeetCode.
+- 💡 Solved 150+ problems on GeeksforGeeks.
+- 💡 Solved 200+ problems on CodeChef.
 
 ---
 
